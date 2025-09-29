@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cc45300b-14a7-4005-a22b-cd84d33f781e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/ChatServer.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/ProgettoChat.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/build.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/manifest.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/chat.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/Anton-Regular.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/BIG JOHN.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/Cinzel-VariableFont_wght.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/IslandMoments-Regular.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/KeepCalm-Medium.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/LuxuriousRoman-Regular.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/MoonLight.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/Slim Joe.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/body-font-family.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/font/body-font.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/immagini/sfondo_indexjpg.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/public/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/ChatServer/src/ChatServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Progetto_fine/DOCUMENTAZIONE/Nuovo Documento di testo.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Progetto_fine" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2xDbsZQ1fmTKLJ9P6T0aUrWTS1R" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ChatServer.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/simon/Desktop/Progetto_fine"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="ChatServer" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ChatServer" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cc45300b-14a7-4005-a22b-cd84d33f781e" name="Changes" comment="" />
+      <created>1747475799248</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1747475799248</updated>
+    </task>
+    <servers />
+  </component>
+</project>
